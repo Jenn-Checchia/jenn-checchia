@@ -1,12 +1,8 @@
 <div align="center">
-  <h1>Oi! Eu sou a Jenniffer (Jenn) 🔥</h1>
-  <p>Estudante estudante e pesquisadora em • Robótica, microcontroladores e uns códigos web por aí</p>
-  <br>
+  <h21>Oiê! Eu sou a Jenn 🔥</h2>
+  <p>Estudante em • Robótica Educacional, microcontroladores e uns códigos web por aí</p>
 </div>
 
-<br>
-
----
 
 ### 🚀 Sobre mim
 - 🎓 Estudante (entre pesquisa, código e MUITO café).
@@ -34,12 +30,4 @@
   <img src="https://img.shields.io/badge/JavaScript-FACC15?style=for-the-badge&logo=javascript&logoColor=black" />
 </div>
 
----
 
-### 📊 Minhas estatísticas
-
-<div align="center">
-  <!-- Cores customizadas: fundo escuro, borda azul/laranja, títulos em vermelho/laranja e ícones em amarelo -->
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Jenn-Checchia&show_icons=true&include_all_commits=true&count_private=true&bg_color=0d1117&border_color=1e3a5f&title_color=ff4d4d&icon_color=facc15&text_color=e6edf3"/>
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jenn-Checchia&layout=compact&langs_count=6&bg_color=0d1117&border_color=1e3a5f&title_color=ff4d4d&text_color=e6edf3"/>
-</div>
