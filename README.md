@@ -1,5 +1,5 @@
 <div align="center">
-  <h21>Oiê! Eu sou a Jenn 🔥</h2>
+  <h2>Oiê! Eu sou a Jenn 🔥</h2>
   <p>Estudante em • Robótica Educacional, microcontroladores e uns códigos web por aí</p>
 </div>
 
