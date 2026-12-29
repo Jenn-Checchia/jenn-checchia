@@ -24,7 +24,7 @@
   <img src="https://img.shields.io/badge/C%2B%2B-1E40AF?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-F59E0B?style=for-the-badge&logo=python&logoColor=black" />
   <img src="https://img.shields.io/badge/Robótica-DC2626?style=for-the-badge&logo=arduino&logoColor=white" />
-  <img src="https://img.shields.io/badge/ESP32-EA580C?style=for-the-badge&logo=espressif&logoColor=white" />
+  <img src="https://img.shields.io/badge/micro:bit-EA580C?style=for-the-badge&logo=microsoft&logoColor=white" />
   <img src="https://img.shields.io/badge/HTML5-F97316?style=for-the-badge&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/CSS3-2563EB?style=for-the-badge&logo=css3&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-FACC15?style=for-the-badge&logo=javascript&logoColor=black" />
