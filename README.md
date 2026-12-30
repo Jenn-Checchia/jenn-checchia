@@ -58,13 +58,3 @@
 **💻 Software:**
 - **Dashboard de análise da Olimpíada Brasileira de Robótica (OBR) na Modalidade Teórica (2025)** — [Ver repositório](https://github.com/Jenn-Checchia/Analise-OBR-Teorica)
 
-<details>
-  <summary><b>📚 Ver outros resumos publicados (2021–2025)</b></summary>
-  <br>
-  <ul>
-    <li><b>Integra UFMS 2025:</b> UFMS APOIA - Escritório de Projetos do Paraná: Educação, Inovação e Governança para o Desenvolvimento (Meta 2).</li>
-    <li><b>Integra UFMS 2024:</b> UFMS APOIA - Escritório de Projetos do Paraná: Educação, Inovação e Governança para o Desenvolvimento (Meta 2).</li>
-    <li><b>I SeSTeD 2024:</b> OFICINA 1 – Explorando o Microbit: Robótica Educacional na Sala de Aula.</li>
-    <li><b>V Jornada da Integração do Ifes (2021):</b> O Scratch aplicado aos fenômenos de Interferência e Batimentos.</li>
-  </ul>
-</details>
