@@ -9,9 +9,6 @@
     <a href="https://orcid.org/0009-0007-8754-8712" target="_blank">
       <img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID" />
     </a>
-    <a href="https://scratch.mit.edu/projects/723938957/" target="_blank">
-      <img src="https://img.shields.io/badge/Scratch-F59E0B?style=for-the-badge&logo=scratch&logoColor=white" alt="Scratch" />
-    </a>
   </p>
   <p>
     <img src="https://komarev.com/ghpvc/?username=Jenn-Checchia&label=PROFILE+VIEWS&color=DC2626&style=flat-square" alt="Profile Views" />
